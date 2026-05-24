@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Курсовая работа</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="header_container">
+            <div class="header_form">
+                <img src="img/логотип.svg" alt="Лого" draggable="false">
+            </div>
+            <div class="button_registration">
+                <button class="btn_login" id="log-in-btn" title="вход"><img src="img/кнопка входа.svg" alt="вход"
+                        draggable="false"></button>
+                <button class="btn_login" id="sing-up-btn" title="регистрация"><img src="img/кнопка регистрации.svg"
+                        alt="регистрация" draggable="false"></button>
+
+            </div>
+            <button class="burger_btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <div class="parent_registration">
+        <div class="shadow_registration"></div>
+        <div class="modal_registrate_login">
+            <button class="btn_close"><img src="img/Крест.svg"></button>
+            <div class="switch_form_btn">
+                <button class=" btn_log_in"><span class="circle"></span> Вход</button>
+                <button class=" btn_sign_up"><span class="circle"></span> Регистрация</button>
+            </div>
+            <form>
+                <div class="registration">
+                    <div class="input_log_sign">
+                        <div class="hint_reg">
+                            <label for="login" class="label_modal">Придумайте логин</label>
+                            <input class="input_modal " type="text" id="login" placeholder="Логин" required>
+                        </div>
+                        <div class="hint_reg">
+                            <label for="password" class="label_modal">Придумайте пароль</label>
+                            <div class="hide_pass">
+                                <input class="input_modal input_hide_pass" type="password" id="password"
+                                    placeholder="Пароль" required>
+                                <button type="button" class="eyes_close_open_pass">
+                                    <img src="img/закрытый глаз.svg" class="close_eye">
+                                    <img src="img/открытый глаз.svg" class="open_eye"></button>
+                            </div>
+                        </div>
+                        <div class="hint_reg">
+                            <label for="password_repeat" class="label_modal label_repeat_pass"><span
+                                    class="label_pass_circle"></span>Повторите пароль</label>
+                            <div class="hide_pass">
+                                <input class="input_modal input_hide_pass" type="password" id="password_repeat"
+                                    placeholder="Пароль" required disabled>
+                                <button type="button" class="eyes_close_open_pass">
+                                    <img src="img/закрытый глаз.svg" class="close_eye">
+                                    <img src="img/открытый глаз.svg" class="open_eye"></button>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="pass_warm">Пароли не совпадают!</p>
+                    <button type="submit" class="button_submit_modal" id="btn-submit-registration">Регистрация</button>
+                </div>
+            </form>
+
+
+            <form>
+                <div class="form_login">
+                    <div class="input_log_sign">
+                        <div>
+                            <div class="label_login_modal"><label for="log-in-form" class="label_modal ">Введите логин и
+                                    пароль</label></div>
+                            <input class="input_modal" type="text" id="log-in-form" placeholder="Логин" required>
+                        </div>
+                        <div class="pass_hint">
+                            <div class="hide_pass">
+                                <input class="input_modal input_hide_pass" type="password" id="pass_login_form"
+                                    placeholder="Пароль" required>
+                                <button type="button" class="eyes_close_open_pass">
+                                    <img src="img/закрытый глаз.svg" class="close_eye">
+                                    <img src="img/открытый глаз.svg" class="open_eye"></button>
+                            </div>
+                            <!-- <label for="pass_login_form" class="label_modal label_pass_login">Забыли пароль</label> -->
+                        </div>
+                    </div>
+                    <button type="submit" class="button_submit_modal" id="btn-login-submit">Войти</button>
+                </div>
+            </form>
+
+
+            <form>
+                <div class="form_logout">
+                    <h3 class="title_logOut"> Выйти из аккаунта?</h3>
+                    <button type="button" class="btn_logout">Выйти</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <nav>
+        <div class="nav_content">
+
+
+
+            <button class="btn_arrow" title="раскрыть панель"><img src="img/Стрелочка.svg" class="img_arrow">
+                <img src="img/иконка подмены стрелки.svg" class="img_replace">
+            </button>
+
+            <button class="btn_nav active" title="создать запись" data-value="main-note"><img
+                    src="img/добавить.svg"></button>
+            <button class="btn_nav" title="все записи" data-value="all-notes"><img src="img/все записи.svg"></button>
+            <button class="btn_nav" title="избранное" data-value="favourite-notes"><img
+                    src="img/избранное.svg"></button>
+
+            <button class="btn_nav" title="архив" data-value="archive-notes"><img src="img/архив.svg"></button>
+            <button class="btn_nav" title="корзина" data-value="trash-notes"><img src="img/корзина.svg"></button>
+        </div>
+
+        <div class="dropdown_list">
+            <div class="btn_arrow_list"><button class="btn_arrow_return"><img src="img/Стрелочка.svg"></button></div>
+            <ul class="content_list">
+                <li><a href="#" class="item_list" data-value="main-note">Создать новую запись </a></li>
+                <li><a href="#" class="item_list" data-value="all-notes">Все записи</a></li>
+                <li><a href="#" class="item_list" data-value="favourite-notes">Избранное</a></li>
+                <li><a href="#" class="item_list" data-value="archive-notes">Архив</a></li>
+                <li><a href="#" class="item_list" data-value="trash-notes">Корзина</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+    
+    <main id="main-note" class="content active">
+        <section class="note">
+            <div class="note_container">
+                <div class="note_items">
+                    <img class="decoration" src="img/скрепка.svg" alt="скрепка">
+                    <div class='note_flex'>
+
+                        <form id="note_form">
+                            <input class="input_note_title" type="text" placeholder="Заголовок заметки" size="35"
+                                maxlength="40">
+                            <div class="form_line">
+                                <hr class="line">
+                            </div>
+                            <div class="textarea_note" contenteditable="true" data-placeholder="Текст заметки..."
+                                id="note-content"></div>
+                        </form>
+                    </div>
+                    <div class="toolbar_note">
+                        <button data-command="undo" class="btn_tool" title="отменить"><img
+                                src="img/отменить.svg"></button>
+                        <button data-command="redo" class="btn_tool" title="вернуть"><img
+                                src="img/повторить.svg"></button>
+                        <button data-command="bold" class="btn_tool btn_biu" title="жирный"><b>Ж</b></button>
+                        <button data-command="italic" class="btn_tool btn_biu" title="курсив"><i>К</i></button>
+                        <button data-command="underline" class="btn_tool btn_biu" title="подчеркнутый"><u>Ч</u></button>
+                        <button data-command="insertUnorderedList" class="btn_tool" title="маркер"><img
+                                src="img/маркер.svg"></button>
+                        <button data-command="insertOrderedList" class="btn_tool" title="нумерация"><img
+                                src="img/нумерация.svg"></button>
+                    </div>
+
+                </div>
+                <div class="button_position_form">
+                    <button class="btn_back">Назад</button>
+                    <p id="text_authorisation">Авторизуйтесь, чтобы сохранить</p>
+                    <button type="submit" form="note_form" class="btn_submit_form"
+                        id="btn_create_data">Сохранить</button>
+                    <button type="submit" form="note_form" class="btn_submit_form" id="btn-update"
+                        style="display: none;">Обновить</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="favourite-notes" class="content">
+        <div class="empty">
+            <p>Этот список ещё пуст, здесь появятся ваши<br> избранные записи</p>
+        </div>
+        <div class="notes-list"></div>
+    </div>
+    <div id="all-notes" class="content">
+        <div class="empty">
+            <p>Этот список ещё пуст, здесь появятся <br>ваши записи</p>
+        </div>
+        <div class="notes-list"></div>
+    </div>
+    <div id="archive-notes" class="content">
+        <div class="empty">
+            <p>Этот список пуст, здесь появятся ваши<br> архивированные записи</p>
+        </div>
+        <div class="notes-list"></div>
+    </div>
+    <div id="trash-notes" class="content">
+        <div class="empty">
+            <p>Этот список пуст, здесь появятся ваши<br> удаленные записи</p>
+        </div>
+        <div class="notes-list"></div>
+    </div>
+
+    <div class="mobile_menu" id="mobile-menu">
+        <div class="mobile_menu_content">
+            <!-- Блок авторизации -->
+            <div class="mobile_auth">
+                <button class="mobile_auth_btn" id="mobile-login">Вход</button>
+                <button class="mobile_auth_btn" id="mobile-signup">Регистрация</button>
+                <button class="mobile_auth_btn mobile_logout_btn" id="mobile-logout">Выйти</button>
+            </div>
+
+            <!-- Блок навигации -->
+            <ul class="mobile_nav_list">
+                <li><a href="#" class="mobile_item" data-value="main-note">Создать запись</a></li>
+                <li><a href="#" class="mobile_item" data-value="all-notes">Все записи</a></li>
+                <li><a href="#" class="mobile_item" data-value="favourite-notes">Избранное</a></li>
+                <li><a href="#" class="mobile_item" data-value="archive-notes">Архив</a></li>
+                <li><a href="#" class="mobile_item" data-value="trash-notes">Корзина</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
